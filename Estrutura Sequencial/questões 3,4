@@ -1,0 +1,43 @@
+3.Faça um programa em C que dado um número qualquer, inteiro, informado pelo usuário ou não, apresente seu sucessor e seu antecessor.
+
+Usar pelo menos 1 variável.
+Mostrar o número, seu sucessor e seu antecessor.
+Exemplo de saída: "Número digitado <num>. Sucessor: <suce>. Antecessor: <antec>".
+
+resposta: 
+
+#include <stdio.h>
+int main() {
+  int numero1, resultado_soma, resultado_subtração;
+
+  printf("Digite o numero: ");
+    scanf("%i", &numero1);
+
+  resultado_soma = numero1 + 1;
+  resultado_subtração = numero1 - 1;
+
+  printf("O antecessor é %i\no sucessor é %i", resultado_subtração, resultado_soma);
+  return 0;
+
+}
+
+4.Faça um programa em C que informe quanto é um número qualquer, inteiro e informado pelo usuário, elevado a 2.
+
+Usar pelo menos 1 variável.
+Exemplo de saída: "O número <num> elevado a 2 é <resultado>".
+
+resposta:
+
+#include <stdio.h>
+int main(){
+  int numero1, resultado;
+
+  printf("numero: ");
+  scanf("%i",&numero1);
+
+  resultado = numero1 * numero1;
+
+  printf("numero %i elevado a 2 = %i",numero1, resultado);
+  return 0;
+
+}
