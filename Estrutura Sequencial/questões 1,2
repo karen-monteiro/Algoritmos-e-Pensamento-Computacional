@@ -1,0 +1,49 @@
+1.Faça um programa em C que dado dois valores quaisquer, inteiros, informados pelo usuário, apresente duas operações básicas de sua preferência.
+
+Usar pelo menos 3 variáveis.
+Apresentar o resultado mostrando os números digitados, o resultado além das operações.
+Exemplo de saída: 13 + 5 = 18
+
+resposta: 
+
+#include <stdio.h>
+
+int main()
+{
+  int numero1, numero2,resultadomais, resultadomenos;
+  printf("digite o primeiro numero: ");
+scanf("%i", &numero1);
+  printf("digite o segundo numero: ");
+scanf("%i", &numero2);
+  resultadomais = numero1 + numero2;
+    printf("O resultado é %i + %i = %i\n", numero1, numero2, resultadomais);    
+  resultadomenos = numero1 - numero2;
+    printf("O resultado é %i - %i = %i", numero1, numero2, resultadomenos);
+  return 0;
+
+}
+
+
+2.Faça um programa em C que dados dois valores quaisquer, reais, informados pelo usuário, apresente a média destes números.
+
+Usar pelo menos 2 variáveis.
+Apresentar o resultado com 1 casa decimal.
+Exemplo de saída: "A média entre <numA> e <numB> é <média>.
+
+resposta: 
+
+#include <stdio.h>
+
+int main() {
+  int numero1, numero2, resultado, media;
+  printf("Digite o primeiro numero: ");
+    scanf("%i", &numero1);
+  printf("Digite o segundo numero: ");
+   scanf("%i", &numero2);
+  resultado = numero1 + numero2;
+  media = resultado / 2;
+  printf("A media é %i", media);
+
+return 0;
+
+}
